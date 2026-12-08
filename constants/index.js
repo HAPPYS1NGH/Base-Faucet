@@ -124,6 +124,17 @@ export const faucetInfo = {
       image: "faucets/openfaucetorg.png",
       address: "0x6752365ce8c2330fe7422B6322823BcdA2B74F67",
     },
+    {
+      name: "faucets.dev",
+      link: "https://faucets.dev/faucet/sepolia",
+      maxAmount: "0.3",
+      minAmount: "0.3",
+      recover: "24 Hours",
+      dailySupply: "None",
+      required: "Mainnet Balance",
+      image: "faucets/faucets-dev.svg",
+      address: "0x2442ab7632D5650775C0099b188D33540B7E959D",
+    },
   ],
   BaseSepolia: [
     {
@@ -257,6 +268,17 @@ export const faucetInfo = {
       required: "None",
       image: "faucets/openfaucetorg.png",
       address: "0x6752365ce8c2330fe7422B6322823BcdA2B74F67",
+    },
+    {
+      name: "faucets.dev",
+      link: "https://faucets.dev/faucet/base-sepolia",
+      maxAmount: "0.3",
+      minAmount: "0.3",
+      recover: "24 Hours",
+      dailySupply: "None",
+      required: "Mainnet Balance",
+      image: "faucets/faucets-dev.svg",
+      address: "0x2442ab7632D5650775C0099b188D33540B7E959D",
     },
   ],
 };
